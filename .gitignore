@@ -1,0 +1,14 @@
+# MoonBit build outputs and dependency cache
+_build/
+.mooncakes/
+
+# Local editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
